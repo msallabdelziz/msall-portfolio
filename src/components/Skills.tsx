@@ -124,7 +124,6 @@ const skillsData: Skill[] = [{
   name: "Terminal",
   category: "Cloud & DevOps",
   icon: <Terminal className="text-tech-light-blue" size={24} />
-} />
 }, {
   name: "Jira",
   category: "Cloud & DevOps",
