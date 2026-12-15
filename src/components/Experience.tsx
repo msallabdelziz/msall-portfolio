@@ -60,7 +60,7 @@ const experienceData: ExperienceItem[] = [{
   company: "KGM Consulting",
   period: "03/2022 - 04/2023",
   description: [
-    "Développement backend (Node.js, Express, Java/Spring, PHP avec Laravel et Symfony) et frontend (Angular, React) d'applications utilisées par plus de 500 utilisateurs",
+    "Développement backend (Node.js, Express, Java/Spring, PHP avec Laravel et Symfony) et frontend (Angular, React) d'applications utilisées par plus de 1000 utilisateurs",
     "Conception d'API REST et de bases de données (MongoDB, SQL), avec authentification et sécurisation des accès",
     "Déploiement des applications sur AWS et optimisation des temps de chargement",
     "Analyse des besoins, conception de l'architecture logicielle et intégration des bases de données",
