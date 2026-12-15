@@ -173,7 +173,7 @@ const Contact: React.FC = () => {
               
               <h3 className="text-xl font-semibold mb-4 text-tech-lightest-slate">Réseaux sociaux</h3>
               <div className="flex space-x-4">
-                <a href="https://github.com/msallabdelaziz" target="_blank" rel="noopener noreferrer" className="text-tech-light-slate hover:text-tech-light-blue transition-colors p-2 hover:bg-tech-light-blue/10 rounded-full" aria-label="GitHub">
+                <a href="https://github.com/msallabdelziz" target="_blank" rel="noopener noreferrer" className="text-tech-light-slate hover:text-tech-light-blue transition-colors p-2 hover:bg-tech-light-blue/10 rounded-full" aria-label="GitHub">
                   <Github size={22} />
                 </a>
                 <a href="https://www.linkedin.com/in/msallabdelaziz/" target="_blank" rel="noopener noreferrer" className="text-tech-light-slate hover:text-tech-light-blue transition-colors p-2 hover:bg-tech-light-blue/10 rounded-full" aria-label="LinkedIn">
