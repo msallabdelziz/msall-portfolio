@@ -49,25 +49,35 @@ const experienceData: ExperienceItem[] = [{
   technologies: ["RAG multi-agents", "NLP", "PySpark", "ARIMA/SARIMA", "scikit-learn", "Docker", "Flask/FastAPI", "API REST", "Power BI", "Tableau"]
 }, {
   id: 3,
-  title: "Consultant Junior IT et DATA (stage)",
+  title: "Consultant Junior IT et DATA (Young Professional Program - YPP)",
   company: "African Development Bank",
   period: "08/2023 - 02/2024",
   description: ["Archivage de données avec SANKOFA, gestion des infrastructures", "Développement d'un chatbot pour l'extraction de données à partir de documents PDF - avec du Python, NLP et des modèles d'IA pour améliorer l'interactivité", "Développement de solutions pour la gestion des stocks"],
   technologies: ["Python", "NLP", "IA", "Chatbot", "Gestion de données"]
 }, {
   id: 4,
-  title: "Développeur Web",
+  title: "Développeur Full-Stack",
   company: "KGM Consulting",
   period: "03/2022 - 04/2023",
-  description: ["Développement Backend avec NodeJS, Symfony, Laravel et Frontend avec Angular, React JS", "Analyse des besoins, conception de l'architecture logicielle et intégration de bases de données"],
-  technologies: ["React", "Angular", "Node.js", "Symfony", "Laravel", "JavaScript"]
+  description: [
+    "Développement backend (Node.js, Express, Java/Spring, PHP avec Laravel et Symfony) et frontend (Angular, React) d'applications utilisées par plus de 500 utilisateurs",
+    "Conception d'API REST et de bases de données (MongoDB, SQL), avec authentification et sécurisation des accès",
+    "Déploiement des applications sur AWS et optimisation des temps de chargement",
+    "Analyse des besoins, conception de l'architecture logicielle et intégration des bases de données",
+    "Travail en méthode Agile, avec tests et documentation technique"
+  ],
+  technologies: ["Node.js", "Express", "Java/Spring", "Laravel", "Symfony", "Angular", "React", "MongoDB", "SQL", "AWS", "API REST"]
 }, {
   id: 5,
-  title: "Développeur web / Stage",
-  company: "3W Agency - DAKAR",
+  title: "Développeur Web",
+  company: "3W Consulting - DAKAR",
   period: "01/2021 - 03/2022",
-  description: ["Gestion de contenus et mise à jour du site Web CORIS-BANK", "Évolution et maintenance de sites Internet des clients", "Conception et Développement d'Api"],
-  technologies: ["Développement Web", "Gestion de contenus", "API", "Web maintenance"]
+  description: [
+    "Développement d'applications web : backend (Node.js, PHP) et frontend (Angular, React)",
+    "Déploiement sur AWS",
+    "Maintenance corrective et évolutive des applications"
+  ],
+  technologies: ["Node.js", "PHP", "Angular", "React", "AWS", "Maintenance applicative"]
 }];
 
 const Experience: React.FC = () => {
