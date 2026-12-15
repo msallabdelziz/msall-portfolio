@@ -12,6 +12,30 @@ type Project = {
   category: string | string[];
 };
 const projectsData: Project[] = [{
+  id: 7,
+  title: "Classifieur BERT multilingue (ALTEN)",
+  description: "Classifieur de documents multilingue sur 4 axes, basé sur BERT. Entraînement local sur GPU avec CUDA, puis passage sur des ressources cloud, déploiement via FastAPI et Docker. Résultat : -25 % de temps de traitement et -30 % de temps de réponse.",
+  image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&h=340",
+  technologies: ["Python", "BERT", "PyTorch", "FastAPI", "Docker", "Azure"],
+  featured: true,
+  category: "data"
+}, {
+  id: 8,
+  title: "RAG multi-agents en production (BAD)",
+  description: "Système RAG multi-agents déployé en production avec des API sécurisées, pour extraire l'information de documents sources et la rendre exploitable (génération de rapports).",
+  image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=600&h=340",
+  technologies: ["Python", "LangChain", "LangGraph", "RAG", "FastAPI", "Docker"],
+  featured: true,
+  category: "data"
+}, {
+  id: 9,
+  title: "Datathon IA School 2024 – Finaliste",
+  description: "Finaliste du Datathon organisé par IA School en 2024 : projet de data science mené en équipe, de l'exploration des données à la restitution.",
+  image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=600&h=340",
+  technologies: ["Python", "Machine Learning", "Data Science"],
+  featured: true,
+  category: "data"
+}, {
   id: 1,
   title: "ChatBot MultiPDF",
   description: "Une application de chatbot capable de répondre à des questions basées sur le contenu de plusieurs fichiers PDF.",
