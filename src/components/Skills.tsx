@@ -21,10 +21,6 @@ const skillsData: Skill[] = [{
   category: "Language",
   icon: <FileCode className="text-tech-light-blue" size={24} />
 }, {
-  name: "R",
-  category: "Language",
-  icon: <BarChart2 className="text-tech-light-blue" size={24} />
-}, {
   name: "PHP",
   category: "Language",
   icon: <Code className="text-tech-light-blue" size={24} />
@@ -33,13 +29,17 @@ const skillsData: Skill[] = [{
   category: "Language",
   icon: <Coffee className="text-tech-light-blue" size={24} />
 }, {
-  name: "Machine Learning et Deep Learning",
-  category: "DATA & IA",
-  icon: <Brain className="text-tech-light-blue" size={24} />
-}, {
   name: "NLP, LLM, Embedding, RAG",
   category: "DATA & IA",
   icon: <Terminal className="text-tech-light-blue" size={24} />
+}, {
+  name: "LangChain / LangGraph (agents)",
+  category: "DATA & IA",
+  icon: <GitBranch className="text-tech-light-blue" size={24} />
+}, {
+  name: "Machine Learning et Deep Learning",
+  category: "DATA & IA",
+  icon: <Brain className="text-tech-light-blue" size={24} />
 }, {
   name: "TensorFlow",
   category: "DATA & IA",
@@ -73,6 +73,22 @@ const skillsData: Skill[] = [{
   category: "DATA & IA",
   icon: <LineChart className="text-tech-light-blue" size={24} />
 }, {
+  name: "Pandas, NumPy, XGBoost, LightGBM",
+  category: "DATA & IA",
+  icon: <ChartBar className="text-tech-light-blue" size={24} />
+}, {
+  name: "PySpark, Airflow",
+  category: "DATA & IA",
+  icon: <GitMerge className="text-tech-light-blue" size={24} />
+}, {
+  name: "FastAPI",
+  category: "FrontEnd & BackEnd",
+  icon: <Server className="text-tech-light-blue" size={24} />
+}, {
+  name: "NestJS",
+  category: "FrontEnd & BackEnd",
+  icon: <Server className="text-tech-light-blue" size={24} />
+}, {
   name: "NodeJS",
   category: "FrontEnd & BackEnd",
   icon: <Server className="text-tech-light-blue" size={24} />
@@ -82,10 +98,6 @@ const skillsData: Skill[] = [{
   icon: <LayoutDashboard className="text-tech-light-blue" size={24} />
 }, {
   name: "MongoDB",
-  category: "FrontEnd & BackEnd",
-  icon: <Database className="text-tech-light-blue" size={24} />
-}, {
-  name: "PostgreSQL",
   category: "FrontEnd & BackEnd",
   icon: <Database className="text-tech-light-blue" size={24} />
 }, {
@@ -109,21 +121,9 @@ const skillsData: Skill[] = [{
   category: "Cloud & DevOps",
   icon: <Server className="text-tech-light-blue" size={24} />
 }, {
-  name: "AWS",
-  category: "Cloud & DevOps",
-  icon: <Cloud className="text-tech-light-blue" size={24} />
-}, {
   name: "Terminal",
   category: "Cloud & DevOps",
   icon: <Terminal className="text-tech-light-blue" size={24} />
-}, {
-  name: "Hadoop",
-  category: "Cloud & DevOps",
-  icon: <GitMerge className="text-tech-light-blue" size={24} />
-}, {
-  name: "Google Cloud",
-  category: "Cloud & DevOps",
-  icon: <Cloud className="text-tech-light-blue" size={24} />
 }, {
   name: "GitLab",
   category: "Cloud & DevOps",
@@ -132,24 +132,24 @@ const skillsData: Skill[] = [{
   name: "Jira",
   category: "Cloud & DevOps",
   icon: <Settings className="text-tech-light-blue" size={24} />
+}, {
+  name: "Azure (Container Apps, DevOps)",
+  category: "Cloud & DevOps",
+  icon: <Cloud className="text-tech-light-blue" size={24} />
+}, {
+  name: "CI/CD, MLOps",
+  category: "Cloud & DevOps",
+  icon: <GitBranch className="text-tech-light-blue" size={24} />
+}, {
+  name: "Claude Code, Cursor, Copilot",
+  category: "Cloud & DevOps",
+  icon: <Wrench className="text-tech-light-blue" size={24} />
 }];
 
-const categoryData = [{
-  name: "Language",
-  value: 6
-}, {
-  name: "DATA & IA",
-  value: 10
-}, {
-  name: "FrontEnd & BackEnd",
-  value: 7
-}, {
-  name: "Mobile",
-  value: 1
-}, {
-  name: "Cloud & DevOps",
-  value: 6
-}];
+const categoryData = ["Language", "DATA & IA", "FrontEnd & BackEnd", "Mobile", "Cloud & DevOps"].map(name => ({
+  name,
+  value: skillsData.filter(skill => skill.category === name).length
+}));
 
 const COLORS = ['#64ffda', '#38bdf8', '#818cf8', '#6ee7b7', '#f472b6', '#fbbf24', '#fb923c'];
 

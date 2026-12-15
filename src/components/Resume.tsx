@@ -39,13 +39,13 @@ const Resume: React.FC = () => {
             <FileText size={48} className="mx-auto mb-4 text-tech-light-blue" />
             <h3 className="text-xl font-semibold mb-3 text-tech-lightest-slate">Mon CV</h3>
             <p className="text-tech-light-slate mb-6">
-              Je suis Mamadou Abdel Aziz Sall, en phase finale de mon Master 2 en Data Science & IA. 
-              Passionné par l'analyse des données et l'intelligence artificielle, je recherche un stage 
-              de fin d'étude de 4 à 6 mois pour appliquer mes compétences en IA, DATA et Programmation.
+              Je suis Mamadou Abdel Aziz Sall, ingénieur IA diplômé d'un Master en Data Science & IA. 
+              Je conçois et déploie des solutions d'IA générative, de RAG et d'agents, du prototype à la 
+              production. Je suis disponible immédiatement et je cherche une nouvelle opportunité en IA / Data.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a 
-                href="/CV_Mamadou_Abdel_Aziz_Sall.png"
+                href="/CV_Mamadou_Abdel_Aziz_Sall.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-center w-full sm:w-auto bg-transparent hover:bg-tech-light-blue/10 text-tech-light-blue font-medium px-6 py-3 border border-tech-light-blue rounded-md transition-all duration-300"
@@ -54,8 +54,8 @@ const Resume: React.FC = () => {
                 Voir mon CV
               </a>
               <a 
-                href="/CV_Mamadou_Abdel_Aziz_Sall.png"
-                download="CV_Mamadou_Abdel_Aziz_Sall.png"
+                href="/CV_Mamadou_Abdel_Aziz_Sall.pdf"
+                download="CV_Mamadou_Abdel_Aziz_Sall.pdf"
                 className="group flex items-center justify-center w-full sm:w-auto bg-tech-light-blue text-tech-dark-blue hover:bg-tech-light-blue/90 font-medium px-6 py-3 rounded-md transition-all duration-300"
               >
                 <Download size={18} className="mr-2" />

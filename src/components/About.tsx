@@ -54,7 +54,7 @@ const About: React.FC = () => {
                 À la croisée de la data, du backend et de l’IA, j’aime transformer des problématiques complexes en solutions robustes, scalables et utiles, avec une forte orientation vers la mise en production et l’impact métier.
               </p>
               <p className="mb-6 text-tech-light-slate">
-                Aujourd’hui, je suis à la recherche d’opportunités en IA/Data où je peux concevoir et déployer des systèmes innovants à fort impact.
+                Aujourd’hui, je suis disponible immédiatement et à la recherche d’une nouvelle opportunité en IA/Data, où je peux concevoir et déployer des systèmes innovants à fort impact.
               </p>
 
               <div className="mt-6 space-y-4">
@@ -68,7 +68,7 @@ const About: React.FC = () => {
                   </div>
                   <div className="flex items-center">
                     <span className="text-tech-light-blue mr-2">▹</span>
-                    <span className="text-tech-light-slate">Anglais (B2)</span>
+                    <span className="text-tech-light-slate">Anglais (B2+)</span>
                   </div>
                   <div className="flex items-center">
                     <span className="text-tech-light-blue mr-2">▹</span>

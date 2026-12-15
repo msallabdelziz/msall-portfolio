@@ -22,33 +22,34 @@ const experienceData: ExperienceItem[] = [{
   title: "ML Engineer / IA Générative",
   company: "ALTEN",
   location: "Direction Innovation Lab | Rennes",
-  period: "06/2025 - 12/2025",
+  period: "06/2025 - 08/2026",
   description: [
+    "Conçu et entraîné un classifieur BERT multilingue sur 4 axes (entraînement local sur GPU avec CUDA, puis cloud) : -25 % de temps de traitement et -30 % de temps de réponse",
     "Conçu et intégré des solutions NLP/LLM dans des applications métier via APIs REST (FastAPI)",
-    "Structuré des workflows IA (entraînement - déploiement - monitoring) pour industrialiser les PoC",
-    "Optimisé les performances backend en réduisant le temps de réponse de 30%",
-    "Containerisé les services via Docker pour garantir portabilité et scalabilité",
+    "Structuré des workflows IA (entraînement, déploiement, monitoring) avec Airflow pour industrialiser les PoC, avec observabilité, explicabilité et versioning des modèles et des données",
+    "Contribué à la v2 d'une application de cartographie de missions : images Docker, configuration d'Azure Container Apps, déploiements en production",
     "Automatisé les livraisons via Azure DevOps (Git, pipelines CI/CD)",
     "Documenté les modèles pour garantir traçabilité et auditabilité"
   ],
-  technologies: ["NLP", "LLM", "FastAPI", "APIs REST", "Docker", "Azure DevOps", "Git", "CI/CD"]
+  technologies: ["BERT", "NLP", "LLM", "FastAPI", "Airflow", "Docker", "Azure Container Apps", "Azure DevOps", "CI/CD", "MLOps"]
 }, {
   id: 2,
   title: "Consultant Junior DATA & IA",
   company: "African Development Bank",
   period: "02/2024 - 02/2025",
   description: [
+    "Mis en production un système RAG multi-agents avec des API sécurisées, pour extraire l'information de documents sources et la rendre exploitable (génération de rapports)",
     "Optimisation ETL et traitements massifs avec PySpark et APIs REST",
     "Prévisions temporelles ARIMA/SARIMA (statsmodels) avec Matplotlib et Seaborn",
     "Détection de fraudes en temps réel (Random Forest, XGBoost via scikit-learn et Spark)",
     "Injection de modèles ML/DL dans des applications via Flask/FastAPI packagés Docker",
-    "Conception d'API REST sécurisées (JWT, Postman, CI GitLab)",
+    "Conception d'API REST sécurisées (JWT, Postman, CI GitLab) et tableaux de bord Power BI et Tableau",
     "Gestion Agile de projets avec GitHub et Jira"
   ],
-  technologies: ["ARIMA/SARIMA", "scikit-learn", "Spark", "PySpark", "Docker", "CI GitLab", "Flask/FastAPI", "API REST", "Postman"]
+  technologies: ["RAG multi-agents", "NLP", "PySpark", "ARIMA/SARIMA", "scikit-learn", "Docker", "Flask/FastAPI", "API REST", "Power BI", "Tableau"]
 }, {
   id: 3,
-  title: "Consultant Junior IT et DATA",
+  title: "Consultant Junior IT et DATA (stage)",
   company: "African Development Bank",
   period: "08/2023 - 02/2024",
   description: ["Archivage de données avec SANKOFA, gestion des infrastructures", "Développement d'un chatbot pour l'extraction de données à partir de documents PDF - avec du Python, NLP et des modèles d'IA pour améliorer l'interactivité", "Développement de solutions pour la gestion des stocks"],
@@ -59,12 +60,12 @@ const experienceData: ExperienceItem[] = [{
   company: "KGM Consulting",
   period: "03/2022 - 04/2023",
   description: ["Développement Backend avec NodeJS, Symfony, Laravel et Frontend avec Angular, React JS", "Analyse des besoins, conception de l'architecture logicielle et intégration de bases de données"],
-  technologies: ["React", "Angular", "Node.js", "Symfony", "JavaScript"]
+  technologies: ["React", "Angular", "Node.js", "Symfony", "Laravel", "JavaScript"]
 }, {
   id: 5,
   title: "Développeur web / Stage",
   company: "3W Agency - DAKAR",
-  period: "Novembre 2021 - Février 2022",
+  period: "01/2021 - 03/2022",
   description: ["Gestion de contenus et mise à jour du site Web CORIS-BANK", "Évolution et maintenance de sites Internet des clients", "Conception et Développement d'Api"],
   technologies: ["Développement Web", "Gestion de contenus", "API", "Web maintenance"]
 }];

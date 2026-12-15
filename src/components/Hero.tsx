@@ -10,9 +10,9 @@ const Hero: React.FC = () => {
   const [typingSpeed, setTypingSpeed] = useState(150);
   const fullName = 'Mamadou Abdel Aziz Sall';
   const jobTitles = [
-    {icon: Code, title: 'Ingénieur ML'},
+    {icon: Code, title: 'Ingénieur IA'},
     {icon: LineChart, title: 'Data Scientist'},
-    {icon: Globe, title: 'IA Generative / LLM '}
+    {icon: Globe, title: 'IA Générative / Agents'}
   ];
 
   useEffect(() => {
@@ -142,7 +142,7 @@ const Hero: React.FC = () => {
                 <a href="https://github.com/msallabdelziz" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center w-10 h-10 bg-transparent hover:bg-tech-light-blue/10 text-tech-light-blue border border-tech-light-blue rounded-full transition-all duration-300">
                   <Github size={20} className="transition-transform duration-300 group-hover:scale-110" />
                 </a>
-                <a href="https://www.linkedin.com/msallabdelziz" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center w-10 h-10 bg-transparent hover:bg-tech-light-blue/10 text-tech-light-blue border border-tech-light-blue rounded-full transition-all duration-300">
+                <a href="https://www.linkedin.com/in/msallabdelaziz/" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center w-10 h-10 bg-transparent hover:bg-tech-light-blue/10 text-tech-light-blue border border-tech-light-blue rounded-full transition-all duration-300">
                   <Linkedin size={20} className="transition-transform duration-300 group-hover:scale-110" />
                 </a>
                 <a href="mailto:msall.abdelaziz@gmail.com" className="group flex items-center justify-center w-10 h-10 bg-transparent hover:bg-tech-light-blue/10 text-tech-light-blue border border-tech-light-blue rounded-full transition-all duration-300">
